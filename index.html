@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="/css/output.css">
+</head>
+
+<body class="font-mainFont bg-neutral-50">
+
+  <div class="container flex-col justify-center max-w-screen gap-x-3 relative">
+    <header class="flex mt-2 lg:px-20 sticky top-0 z-20 bg-neutral-50 py-3">
+      <a href="#" class="hidden md:flex w-30 justify-center">
+        <svg data-name="Layer 1" viewBox="0 0 764 242" xmlns="http://www.w3.org/2000/svg"
+          xmlns:xlink="http://www.w3.org/1999/xlink">
+          <defs>
+            <clipPath id="a">
+              <path class="cls-1" fill="none"
+                d="m597.76 213.38a60 60 0 1 1 76.91-35.86 60.09 60.09 0 0 1-76.91 35.86zm30.79-84.57a30 30 0 1 0 17.93 38.45 30 30 0 0 0-17.93-38.45z" />
+            </clipPath>
+          </defs>
+          <g data-name="Primary Version">
+            <path class="cls-2" fill="#231f20"
+              d="m24.35 189.29 18.53-50.92a15 15 0 0 1 14.12-9.87h14.26a5 5 0 0 1 4.7 6.71l-20.96 57.5a5 5 0 0 1-4.7 3.29h-21.25a5 5 0 0 1-4.7-6.71zm301.45-60.79h126.86a5 5 0 0 1 4.7 6.71l-4.87 13.41a15 15 0 0 1-14.1 9.88h-113.59a29.8 29.8 0 0 1-14.52-3.76 1 1 0 0 0-1 0 29.8 29.8 0 0 1-14.52 3.76h-50a29.8 29.8 0 0 1-14.52-3.76 1 1 0 0 0-1 0 29.8 29.8 0 0 1-14.52 3.76h-50.56a45.05 45.05 0 0 1-44.36 37.5h-27.8a5 5 0 0 1-4.69-6.71l6.08-16.71a10 10 0 0 1 9.4-6.58h17a15 15 0 0 0 13-7.5h-15.49a35 35 0 0 1-35-35v-6.25a41.29 41.29 0 0 1 42.24-41.25c22.52 0.53 40.26 19.48 40.26 42v10.5h49a1 1 0 0 0 1-1v-16.5a5 5 0 0 1 5-5h20a5 5 0 0 1 5 5v16.5a1 1 0 0 0 1 1h48a1 1 0 0 0 1-1v-16.5a5 5 0 0 1 5-5h20a5 5 0 0 1 5 5v16.5a1 1 0 0 0 1 1zm-208.5 0h17.5v-11.25a11.26 11.26 0 0 0-12.34-11.19 11.46 11.46 0 0 0-10.16 11.52v5.92a5 5 0 0 0 5 5zm290.25-42.5a15 15 0 1 0-15-15 15 15 0 0 0 15 15zm16 28a15 15 0 1 0-15-15 15 15 0 0 0 15 15zm-32 0a15 15 0 1 0-15-15 15 15 0 0 0 15 15zm-192.75 80a15 15 0 1 0 15 15 15 15 0 0 0-15-15zm-16-28a15 15 0 1 0 15 15 15 15 0 0 0-15-15zm32 0a15 15 0 1 0 15 15 15 15 0 0 0-15-15zm39 0a15 15 0 1 0 15 15 15 15 0 0 0-15-15zm32 0a15 15 0 1 0 15 15 15 15 0 0 0-15-15z" />
+            <path class="cls-3" fill="#0060ff"
+              d="m723.79 174.11 17.1-47a5 5 0 0 0-3-6.41l-18.8-6.84a5 5 0 0 0-6.41 3l-3.42 9.4-70.47-25.66-10.26 28.2 70.47 25.66-3.42 9.39a5 5 0 0 0 3 6.41l18.8 6.84a5 5 0 0 0 6.41-2.99z" />
+            <g class="cls-4" clip-path="url(#a)">
+              <image transform="translate(558 97)" width="121" height="120"
+                xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHkAAAB4CAYAAADWpl3sAAAACXBIWXMAAAsSAAALEgHS3X78AAAO3klEQVR4Xt2d3bLkNhHH/zo5y1YSUmSfgituSB4mJHxcQ16Aj3xxFyAQ4AYCSYoXAJ6NhSpS1Gabi7E8rVa3uiXL9pz9V82x3WrJcv/Ubc+cObuJiPDQld76F8G6jMpOtY0f03WH/v4k4QVQeoiQ01tPa1IhyA7g4piqdvrHw4T+ICCn7z0tJ0nrD2FT5GVyB2TpQ/98GNBvGnJ6+6lehs+EXB0T8OYT0HvpZoHfJOT0NsvcJrwA6IMgr4c3CPumIBdws/aEbPobgDWbgLx2ff92YN8EZBUulwfD9RMGK5M3ZrHmcwuwT4Wc3lngelOw2iXosyE3zk8fnAf7FMjpnX9TFZHWNKKQlcPKJq93C2QQ8MYTo+3qUhyeAPtQyBe4XKTuqjLhbYBsQgxAJgBvvq63WTY2Pn14dxjsQyCn7y9wtUxQdlXNggy6HktofKcFGEBPqS6Pr8ajQN95Dlu1At6qvcMxe/zAVaePnge8tmvXTK4AtzJZbReKZLObURMyeUIWSx/6aL+s3gVyM3vVliDszsDpthMgR+ZJAP1yH9DTy/W08qxJhiApxl3C1JC2GLwIGO3pw33K91TIIcAqhKPJLOKnbU3BymL/aussdvrsAXoa5BDgrJlMtWyOypqxWsYXRRdDT7uwzwY9BXL6QQfgrRrkuYrPtHcsouuHHxFp92LVp7alD+aB3gx5BdwbsMo/qbsxDcajytjBcQD93twq06TYhN8s0JsgVxncDWeWJp44GtaW3+iCqboQ0gdfDwxUahjylBLdyuaWgm6bJTPdeuDyItHrD4A7bQU9DNlUL4Be/9MUjDPP4mCXWqIjAen9cdBDkN0sHgbHb0i213RFwpfn4/rWgJrHld0+wSjobsgu4KwhSB2dou9xLfGr0PoXpZouT9XalRPbtn7DZdkKu+IgTCOguyCHAWeNBH9YnSfj7n1XdVXRrwGYGrbWuUfnJdQFeUidsd/2VmpRpF8VQCqzksvL9JbCGS0WSWP89F5fNochd2cxlxf00ffMVcn2TjQggv8BCI+MFyVtcbWqABdz7QEdgrwJcJYX/1HQowqPScVG31d8XCnpavXvGrdWCPI0hQObFehgZbP3YBYNXOvbmB5g6etlaUtKezSbXchTspgrwE3VaD9PM67OA9xq3Ag/Avq+1TgdsKcMsjhrkoZtUodzxiexXfeNfpWferAJLoCYDwKZvIu8rLTaI3Zv7ByYJLaVHwFvsG9jFm3rD6NN2e/RaD9DJuTds9iDUbR7zgOS2allq3Ysxfs1M5gZpG+28W1Lon/6Rbtkn5PJWR67vUF70qDxLI4AOalEc6mQd89iroQ+fpGS7anKMsXhDeWLelZU1KwMZG/LLuX4tbK5+eB1qELPV4tTyDcgCU+DqS0Isz0fC6MFN6KoX0NVJh+axVJaNlaZHknZiA/gRrAFU9NMwNEMZ7Ky+dx7sqZoObYWhLbVZAWQYHwA4mRxBKYHTqskIRFag99OueZyy7HrcFHTRUBbfUmJlzKQClhZCNqxpiHAMecik9MP/xPrdYRamZoPvKrcbE91YNU/KmchqfzZvro4guruo5xoMaWfP6tGq8v18X8+2ycP9FqqvesIRFbL1irjluhaw7VOE14UJF6KuSH9npzS9XWmdj29VgmSCNwSvQpsPqB2kFv2EFxAdXT6y2z2H7zOBm6V7cQOrKklp6QXwaLyj8olYC5qtUGMq7S7UlZVqJ+uFXLofnwWcBOi4RCanrhcUjpxlzXujez1MteMMKF2YguJm3xKAMps9jPZkgS+N/gie4Ud8M+vlWZuT1TGWQUMPcit4AehFHIXRZ/GIXMdBRpoZylvi06FgPpvnKjeJWFXXAtbGFJjcU3SHRAs1VEdUc7N4ZUGPpfWH9xbsNYt1dnd6mNqZ6KK9vswJBrcUSXoMUpLA2/LvgnA82w0stJ6qCKxlXIvURnXuoYZYuPuB5lrL+AcXlYriHwBrC8SX5xffHJfwrWPJbUtG5VFJ11mShlzzj25R7Mf2BIC998kdlkkchOHzhdBC/DqozXk9j1IChXzvSr97PKEfZ9+NPF+3KutgE0lrE/LzFQFg8CymEo7t8kImREzFsSWCBPKhTigS7mWsR4cbFgzyjkv3RVcFvyc+c9xWQhZBWABnG8LDc41qua549LvydEE23hyVVuAF6BFNkv42cihJgD8j/sJZSatRpRjqWMPaMYYirY9eG29OK8MjQCvMjmV2ZxfAPDd1y/7+Yk7A+Y+WPoi2XPwpiYXiuc/WdsgA/Gsz9Iu0IMNXIHnQKdG0HNJpnQNcM7YVQv0Z3TN4AIuFZtuMtK9s/tMbYfcq9aisNpkZgLxzJbi3Z49B5DKDNbKsaViXortLLE5pJ8+o+MhZ/WU+qoEY8nk5bgFPC0/1pJNF6jf+dal/Tmx/klks1Cr5EavpUeRMQNxPA8y0A6aBlYqVTslcJ5dd7xtaci/qElY7stOtCJB18RP21pAI+MH+pwLmcuCqAVIlkbelv8NUv6UfIcLxPs74H/PL/5fE6sEsBUIYlhHnUfodiBb4vDlQrDaCFfYwAX4HVsJ336NfYb94us8yFrmhh2WLFRdEor3xxk4AXj80iWTczbfJ+z3qdvtqA05cv2yhLZ8CkUGt5Ta3e/S8okWLucmuuw/ugNee/kC+fHdpWQnXMr5Cwz7flOsgRiriI8Uv89ym6eEKzjCJVv5osjb6n7OTvaCAT+vXFvi8e2NNf+dWr4nc7gvMdszAh4lrJ9mcV96cYDTx/fpOMhFrJxya8nqI8fmtnWbLuATruDkrSaXeD7eCwB8HPJa5gLSgmM+OAXEz72OwRbOCipd9+W5Ei5P3S+lMpsB+zmDf6T6gBR/8NKAhq5VcWr188ZMYsvhZruErR1n23pdhPVTNN6mzeeBZbcNmQcRpFzswMWNwlXbUt1WAE3lsfyPWjJAElQlaO6fxc8BLE/vA/E4SHf0t2+mcoWnZcJFxJSXo0gXr03V0kEbXwafj0G4grJuM4RrlnJf+cHJ2kbMn8rXDWnJ5AA0TQnj91arD7enasdoZ/saYOmjac3s5YD/AoS3a/7auDd0/x578LICHZXsY45hwDVcTMC5dEsR25EwiIHOTdlfHrcWOq0/TgMeuCdPVA/cVpZAsUcy2Mw6lOdbtx1lSi6AqgFlGT8Q+BXyHudsjVm1pXq3BUxr19p4Nrbmwx+eilvq0pn35e1yTBO20AHlnD6+T4D1bc0e5ZWf9z214Krthr0AyuBoMCWgJmzNj7D+1aMGNXLdlg7I7jlfrveyxPQRgdPGaI6dysB4c/BkPRXz+6rVLpsb7qZ2ejq/AwD68tVYeHjAI2CBBlwHcAt4Wg64j+qvLAAvW3h8q1iTDlRTJDYtTQQey2QJKnoBhV9BqD2mBZ479M7HyjS5tQjKds2tuUA2aCPsNmQ1CxVxKIJlNYg2pgtVtLUAe/PVgmUCV/aJGSOgx9mU4hUoADw/dAEMMn35qvjkS+kpxf0qf9ZojdkCrtoS3HIL4PqpHeLX0ZJaBRjo4uEJtXwmvmT57ijnsXKtSQ2MQtMKYNTOjz0YXrulKnNJB1tlaTYmH+TMrJZygBeQ6YvGA1gSL7WxbSraNFu2y18uWIN5C8Br17T6KaBNhR33hQ0AREWpBiKZ3ILFG1dAaAfUhZEBK4vmCI0CyPOL9o/6TZANuYKVlBdr4tuo1HMYfvK491xZvF9VpuW+UbarYzGZKMAdspp+9aiKTAWZvlgewCKKBltZF25GA5dslr8H1pTYjvdgNjOo6zUFFkNLO8Dm8su1RrIXrmcDdDiJbfm+qZ0iNQow6pfV6y+kZTFgQg5F1JYJUrFZDdH+1piDU1/FS7a2UAuf5UCD1AuO2GuSVMj0+SvJDHwrqF67alRO5QHS1iB/bzwqK7CtTK5AbyzdO8j/0oAXN68daABW2rzxNMCzNDomwe8b8ZHKiyPQzyrVQOOeTJ+/4j+ADbcPAm6p9clPdFwzA6kuoc3snFS6szaW7+aDF/31FTs8XuDMjEtrlZZmVy2f6us7upspYlsVpjJgE3oDdO/csox+rSwGIuVakwekpzxbtpnSABTqmIAsu/xYK8lWmbbsnvLUO/q6b6Ga2azJAqxlLwybpp4s7hGtPxyfYsdW4RIdd0BLRfCyGAhAXpVgg+I+PYr67wVYqll+G20erJ6xOkS/9gEDQcjuvVmFzxpCUxlU4FdtU7Q1m1v34sCQWxSCDAD0FwW0VZr5/dcCHAXv+c3MZKmeDGwe0/U1CXQ0i4EOyJW8su21762ec0Tuy4VLwNfUdtA9gIFOyGs2bwHotXP1+G5RWn+EAw2gM5uznItyzt8LGOiEDBhlG4Cfvn5zIc83YV6pjmbyqo7zVsMGzhNw6VE3ZACgzyToVGxUdcQl5hty0iWDyDNZSs3OxlOUZrZsLZhK20gWA4OQAQ56MuCwJi737kxmikKtHJZXEPQoYGAD5IuSX6V7pxbxT95JN8qFlEXFpqkgTK1tC2BgI2T67OX2yTdNbYMOO2/niVSY7RVCv9kGGNgIGQDozwbokalF+kR89hZVOw2foLR78ATAwATIgAJ6ZGrRPpHgRXx6FBkvem9uZTO/B08CDEyCDDDQ06Z244pks9XsgJ4JGJgIGWiUbk89vSLvjQMup8sATZ/MBQwAiXb6gD/9+L/xgXsuaxZk6ZOEURujaXP6anZxTJ98IzLzbk3NZC76UzCrY14XRQCPitYf7HhnEa5VeifAwI6QgQ7QD0XN++v4qtgTMLBjuZZSy3fvpUUyOeACoFF6jyvZ9Nt94WbtmslcVVYfcnk7KJrNVu7k8nwQYODATM5aM7rrElPcP+oHGA9Cwjg5m+l3x8HNOhxyVvpJx9M3ECvVwHmQC3uq/M6Am3Ua5CwfdkcWA3FfE94g5MJ2hXwm3KzTIWeZsLXAtxR1nQ25sF926NPzAQM3BDmrgh0t00AcMODAc0A3INOnj3tmcYhuDnLWCvtIyKu9L5vp97cHlutmIUuld7/yJ9oT6h7Ihon+cNtwsx4MZCkVem/IB+7LDwUs14OFLJXe/YpmQqY/PjyYlv4PbcVHOijlD7MAAAAASUVORK5CYII=" />
+            </g>
+            <path class="cls-5" fill="#0084ff"
+              d="M628.55,128.81l10.26-28.2L600,86.51,547,23.86a5,5,0,0,0-8.51,1.52L503.34,122a5,5,0,0,0,5.54,6.64l80.9-13.89Z" />
+            <path class="cls-5" fill="#0084ff"
+              d="M627,128a4.38,4.38,0,0,0,3,1c.32,0,.22-.52.46-1.19L640,102a3.12,3.12,0,0,1,1,0c2,0-4-2-4-2-.67-.25.78.52.54,1.19l-9.48,25.74C628,128,626.33,127.75,627,128Z" />
+          </g>
+        </svg>
+      </a>
+      <!-- Mobile Header Size -->
+      <div
+        class="flex  flex-1 mx-2 my-1 items-center border-2 border-gray-300 rounded-2xl  px-3 py-2 bg-lightBg focus-within:border-blue-600 focus-within:transition-colors focus-within:duration-500">
+        <div class="w-5 h-5 md:hidden">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 768" fill="none" name="sheypoor">
+            <path fill="blue"
+              d="m684.589 544.832 50.563-138.813c2.663-7.68-1.18-16.247-8.87-18.902l-55.591-20.087c-7.687-2.656-16.262 1.184-18.922 8.861l-10.054 27.764-208.461-75.904-30.457 83.29 208.461 75.904-10.052 27.764c-2.662 7.68 1.181 16.243 8.87 18.902l55.591 20.083c7.392 2.954 15.965-1.18 18.922-8.861z">
+            </path>
+            <path fill="blue"
+              d="M369.094 317.156c-18.333.296-34.889 3.544-49.971 8.271-2.661.887-5.618 1.769-8.279 2.954-15.08 5.609-28.387 12.697-39.327 20.672-5.914 4.138-11.236 8.567-15.967 12.407l-.296.295c-4.731 4.432-9.166 8.567-13.01 12.7-15.968 17.129-23.951 32.784-29.273 43.12-2.365 5.318-4.139 9.158-5.027 12.112l-1.478 4.135c-7.984 21.856-11.532 45.188-10.645 68.522.296 9.155 1.478 18.016 3.253 26.877v.295c5.618 27.175 17.446 52.868 34.596 74.723 5.914 7.385 12.419 14.473 19.516 20.973 17.15 15.651 37.257 28.058 59.138 36.032s45.242 11.517 68.599 10.63c8.576-.295 17.152-1.475 25.728-2.95 27.497-5.318 53.815-17.133 75.991-34.557 7.69-5.907 14.489-12.407 20.996-19.495 15.671-17.129 28.09-37.213 36.073-59.068 0 0 .592-1.478 1.478-4.138.886-2.656 2.071-6.79 3.843-12.404 2.663-11.222 6.505-28.649 5.325-51.686 0-2.953-.298-5.907-.592-8.861-.298-4.135-.889-7.975-1.478-11.815-2.957-18.016-9.168-38.099-20.701-58.774-1.478-2.362-2.957-5.02-4.436-7.382a176.289 176.289 0 0 0-33.411-38.989c-15.376-13.289-34.006-25.104-55.885-33.079a453726.096 453726.096 0 0 1-15.082 41.644l-15.079 41.644c45.83 16.835 69.782 67.635 52.928 113.709-13.011 36.035-47.312 58.186-83.386 58.186a88.971 88.971 0 0 1-30.16-5.315c-45.833-16.835-69.784-67.639-52.929-113.712 16.855-45.779 67.713-69.703 113.841-52.868l15.079-41.644 15.082-41.644c-20.403-7.385-41.101-10.633-60.32-10.633-2.071-.886-3.549-.886-4.733-.886z">
+            </path>
+            <path fill="blue"
+              d="m402.8 411.031 30.457-83.29-114.728-41.643-156.716-184.89c-7.392-8.565-21.29-6.202-25.134 4.43L32.892 390.948c-3.844 10.634 5.322 21.562 16.263 19.495l239.214-41.056L402.8 411.031z">
+            </path>
+          </svg>
+        </div>
+        <input type="text"
+          class="mr-2 ml-2 flex-1 text-sm font-semibold px-2 py-1 placeholder-gray-300 bg-transparent focus:outline-none"
+          placeholder="جست و جو در شیپور">
+        <div class="bg-gray-300 w-[1px] h-8 rounded-3xl ml-2"></div>
+        <div class="flex items-center  text-sm text-gray-400">
+          <a href="#" class="font-light">همه ی ایران </a>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-6">
+            <path fill-rule="evenodd"
+              d="m11.54 22.351.07.04.028.016a.76.76 0 0 0 .723 0l.028-.015.071-.041a16.975 16.975 0 0 0 1.144-.742 19.58 19.58 0 0 0 2.683-2.282c1.944-1.99 3.963-4.98 3.963-8.827a8.25 8.25 0 0 0-16.5 0c0 3.846 2.02 6.837 3.963 8.827a19.58 19.58 0 0 0 2.682 2.282 16.975 16.975 0 0 0 1.145.742ZM12 13.5a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z"
+              clip-rule="evenodd" />
+          </svg>
+
+        </div>
+      </div>
+
+      <!-- Desktop Screen -->
+      <div class="hidden lg:flex  items-center justify-between lg:mr-20  lg:ml-14">
+        <!-- MyAccount - Saved - Messages -->
+
+        <!-- Saved -->
+        <div class="flex mx-3 items-center text-gray-500 hover:text-blue-600">
+          <div class="w-5 h-5 flex items-center">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none">
+              <path fill="currentColor"
+                d="m10.84 20.1-1.35-1.325a62.416 62.416 0 0 1-4.512-4.763C3.66 12.454 3 10.783 3 9c0-1.417.454-2.604 1.362-3.563C5.27 4.479 6.395 4 7.737 4c.758 0 1.512.187 2.262.562.75.375 1.417.98 2.001 1.813.584-.833 1.252-1.438 2.002-1.813.75-.375 1.503-.562 2.261-.562 1.342 0 2.467.479 3.375 1.437C20.546 6.396 21 7.583 21 9c0 1.8-.671 3.487-2.013 5.062a63.69 63.69 0 0 1-4.5 4.738l-1.326 1.275c-.332.333-.719.5-1.161.5-.442 0-.829-.158-1.16-.475Z">
+              </path>
+            </svg>
+          </div>
+          <a href="#">
+            <p>ذخیره ها</p>
+          </a>
+        </div>
+
+        <!-- Messages -->
+        <div class="flex mx-3 text-gray-500 hover:text-blue-600">
+          <div class="w-5 h-5  flex items-center">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <g id="2 Speech Bubbles (Chat)">
+                <g id="Group">
+                  <path id="Vector"
+                    d="M9.94 20.7499C8.76 20.7499 7.62 20.4999 6.55 19.9999L2.89 20.5299C2.65 20.5699 2.42 20.4799 2.25 20.3199C2.08 20.1499 1.99999 19.9099 2.03999 19.6799L2.60001 15.9699C2.20001 15.0099 2 14.0099 2 12.9999C2 10.9799 2.79 9.05994 4.23 7.60994C4.52 7.30994 4.99999 7.31994 5.28999 7.60994C5.57999 7.89994 5.58999 8.37994 5.28999 8.66994C4.12999 9.83994 3.49001 11.3699 3.49001 12.9999C3.49001 13.8699 3.68 14.7399 4.06 15.5699C4.14 15.7399 4.15 15.9299 4.09 16.1099L3.67 18.9099L6.56 18.4899C6.71 18.4699 6.86 18.4899 7 18.5599C8.12 19.1199 9.37 19.3399 10.58 19.2199C10.98 19.1699 11.36 19.4799 11.4 19.8899C11.44 20.2999 11.14 20.6699 10.73 20.7099C10.48 20.7399 10.21 20.7499 9.94 20.7499Z"
+                    fill="currentColor"></path>
+                </g>
+                <path id="Vector_2"
+                  d="M22.0101 11C22.0101 6.73 18.4401 3.25 14.0601 3.25C11.9101 3.25 9.91011 4.07 8.43011 5.54C6.94011 7.01 6.12012 8.94 6.12012 11C6.12012 15.27 9.68012 18.75 14.0601 18.75C14.4601 18.75 14.8401 18.72 15.1601 18.67C15.1701 18.67 15.1901 18.67 15.2001 18.66C15.9901 18.55 16.7401 18.33 17.4501 18L21.1101 18.53C21.3501 18.57 21.5801 18.49 21.7501 18.32C21.9101 18.15 21.9901 17.91 21.9601 17.68L21.4001 13.96C21.8001 13.01 22.0101 12.01 22.0101 11ZM11.6101 11.25C11.5101 11.56 11.2101 11.78 10.8601 11.78C10.4201 11.78 10.0601 11.43 10.0601 11C10.0601 10.57 10.4201 10.22 10.8601 10.22C10.9501 10.22 11.0301 10.23 11.1101 10.26C11.4301 10.36 11.6601 10.66 11.6601 11C11.6601 11.09 11.6401 11.17 11.6101 11.25ZM14.0601 11.78C13.6201 11.78 13.2601 11.43 13.2601 11C13.2601 10.57 13.6201 10.22 14.0601 10.22C14.5001 10.22 14.8601 10.57 14.8601 11C14.8601 11.43 14.5001 11.78 14.0601 11.78ZM17.2601 11.78C16.8201 11.78 16.4601 11.43 16.4601 11C16.4601 10.57 16.8201 10.22 17.2601 10.22C17.7001 10.22 18.0601 10.57 18.0601 11C18.0601 11.43 17.7001 11.78 17.2601 11.78Z"
+                  fill="currentColor"></path>
+              </g>
+            </svg>
+          </div>
+          <a href="#">
+            <p>پیام ها</p>
+          </a>
+        </div>
+        <!-- My Account -->
+        <div class="flex mx-3 text-gray-500 justify-center hover:text-blue-600">
+          <div class="w-5 h-5 flex items-center">
+            <svg viewBox="0 0 14 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <g id="Group">
+                <path id="Vector"
+                  d="M6.76008 7.62C8.79008 7.62 10.4501 5.97 10.4501 3.94C10.4501 1.91 8.80008 0.25 6.76008 0.25C4.73008 0.25 3.08008 1.9 3.08008 3.94C3.08008 5.98 4.73008 7.62 6.76008 7.62Z"
+                  fill="currentColor"></path>
+                <path id="Vector_2"
+                  d="M9.6401 9.0498H4.3701C2.0101 9.0498 0.100098 10.9698 0.100098 13.3198V13.9998C0.100098 14.9598 0.890098 15.7498 1.8501 15.7498H12.1601C13.1201 15.7498 13.9101 14.9598 13.9101 13.9998V13.3298C13.9101 10.9698 11.9901 9.0498 9.6401 9.0498Z"
+                  fill="currentColor"></path>
+              </g>
+            </svg>
+          </div>
+          <a href="#">
+            <p>حساب من</p>
+          </a>
+        </div>
+        <!-- New Post Button -->
+        <div class="text-white bg-blue-600 px-6 py-4 rounded-4xl flex">
+          <div class="mx-2">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none">
+              <path fill="currentColor"
+                d="M18.857 13.143h-5.714v5.714c0 .629-.514 1.143-1.143 1.143a1.146 1.146 0 0 1-1.143-1.143v-5.714H5.143A1.146 1.146 0 0 1 4 12c0-.629.514-1.143 1.143-1.143h5.714V5.143C10.857 4.514 11.371 4 12 4s1.143.514 1.143 1.143v5.714h5.714c.629 0 1.143.514 1.143 1.143s-.514 1.143-1.143 1.143Z">
+              </path>
+            </svg>
+          </div>
+          <a href="#">ثبت آگهی رایگان</a>
+        </div>
+
+      </div>
+
+    </header>
+
+    <div class=" hidden bg-gray-300 h-px mx-36 my-4 md:block"></div>
+
+    <!-- Category Section -->
+
+    <section class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-10 gap-2 my-8 px-14">
+      <div class="flex flex-col items-center justify-center p-2 gap-2">
+        <div class="bg-categoryBgColor rounded-full">
+          <div class="w-14 h-14 p-2.5 flex justify-center items-center">
+            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M33.0334 17.7L32.8 15.8333H35C35.4667 15.8333 35.8334 15.4667 35.8334 15C35.8334 14.5333 35.4667 14.1667 35 14.1667H32.5834L32.35 12.3833C31.95 9.98333 31.55 7.5 26.6 7.5H13.4C8.45002 7.5 8.03336 9.98333 7.63336 12.4167L7.41668 14.1667H5.00002C4.53335 14.1667 4.16669 14.5333 4.16669 15C4.16669 15.4667 4.53335 15.8333 5.00002 15.8333H7.20002L6.96669 17.7C6.08335 17.95 5.48336 18.4 5.13336 18.8C4.38336 19.65 4.05002 20.8667 4.21668 22.1833L4.86668 27.3833C5.11668 29.3833 5.78335 31.6 8.33335 32.2667V34.9833C8.33335 35.45 8.70002 35.8167 9.16669 35.8167C9.63335 35.8167 10 35.45 10 34.9833V32.4833H30V34.9833C30 35.45 30.3667 35.8167 30.8334 35.8167C31.3 35.8167 31.6667 35.45 31.6667 34.9833V32.2667C34.2334 31.6 34.8834 29.3667 35.1334 27.3833L35.7834 22.1833C35.95 20.8667 35.6167 19.65 34.8667 18.8C34.5 18.4 33.9167 17.95 33.0334 17.7ZM9.28335 12.65C9.68335 10.25 9.86669 9.16667 13.4 9.16667H26.6C30.1334 9.16667 30.3167 10.2667 30.7 12.6167L31.3167 17.5H8.65002L9.26668 12.65H9.28335ZM34.1333 21.9667L33.4833 27.1667C33.15 29.8667 32.2334 30.8167 30 30.8167H10C7.76669 30.8167 6.85003 29.8667 6.51669 27.1667L5.86668 21.9667C5.76668 21.1167 5.95002 20.3833 6.38336 19.8833C6.81669 19.4 7.48336 19.15 8.35002 19.15H31.6667C32.5334 19.15 33.2 19.4 33.6333 19.8833C34.0667 20.3833 34.25 21.1167 34.15 21.9667H34.1333ZM30.05 24.1C30.2834 24.3333 30.4167 24.65 30.4167 24.9833C30.4167 25.15 30.3834 25.3167 30.3167 25.4667C30.25 25.6167 30.1667 25.75 30.05 25.8667C29.8167 26.1 29.5 26.2333 29.1667 26.2333C28.8334 26.2333 28.5167 26.1 28.2834 25.8667C28.1667 25.75 28.0833 25.6167 28.0167 25.4667C27.95 25.3167 27.9167 25.15 27.9167 24.9833C27.9167 24.65 28.05 24.3333 28.2834 24.1C28.75 23.6333 29.5834 23.6333 30.05 24.1ZM11.7167 24.1C11.95 24.3333 12.0834 24.65 12.0834 24.9833C12.0834 25.15 12.05 25.3 11.9834 25.4667C11.9167 25.6167 11.8334 25.75 11.7167 25.8667C11.6 25.9833 11.4667 26.0667 11.3167 26.1333C11.1667 26.2 11 26.2333 10.8334 26.2333C10.5 26.2333 10.1834 26.1 9.95002 25.8667C9.83336 25.75 9.75002 25.6167 9.68335 25.4667C9.61668 25.3 9.58335 25.15 9.58335 24.9833C9.58335 24.8167 9.61668 24.65 9.68335 24.5C9.75002 24.35 9.83336 24.2167 9.95002 24.1C10.0667 23.9833 10.2 23.9 10.35 23.8333C10.6667 23.7 11 23.7 11.3167 23.8333C11.4667 23.8833 11.6 23.9833 11.7167 24.1ZM25 24.9833C25 25.45 24.6334 25.8167 24.1667 25.8167H15.8334C15.3667 25.8167 15 25.45 15 24.9833C15 24.5167 15.3667 24.15 15.8334 24.15H24.1667C24.6334 24.15 25 24.5167 25 24.9833Z"
+                fill="currentColor"></path>
+            </svg>
+          </div>
+        </div>
+        <p class="text-sm">وسایل نقلیه</p>
+      </div>
+      <div class="flex flex-col items-center justify-center p-2 gap-2">
+        <div class="bg-categoryBgColor rounded-full">
+          <div class="w-14 h-14 p-2.5 flex justify-center items-center">
+            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M5.03131 35.0137H35.0313" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                stroke-linejoin="round"></path>
+              <path
+                d="M26.6955 10.0225H13.3657C10.609 10.0225 8.37115 12.2591 8.37115 15.0143V34.998H31.7063V15.0305C31.6901 12.2591 29.4522 10.0225 26.6955 10.0225Z"
+                stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+              <path
+                d="M20.0304 28.3525C18.1817 28.3525 16.6898 29.8436 16.6898 31.6913V34.6734C16.6898 34.8679 16.852 35.03 17.0466 35.03H23.0141C23.2087 35.03 23.3709 34.8679 23.3709 34.6734V31.6913C23.3709 29.8436 21.879 28.3525 20.0304 28.3525Z"
+                stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+              <path d="M25.0431 15.0312H23.3728V16.6989H25.0431V15.0312Z" stroke="currentColor" stroke-width="1.5"
+                stroke-linecap="round" stroke-linejoin="round"></path>
+              <path d="M16.7065 15.0312H15.0362V16.6989H16.7065V15.0312Z" stroke="currentColor" stroke-width="1.5"
+                stroke-linecap="round" stroke-linejoin="round"></path>
+              <path d="M25.0431 22.5176H23.3728V24.1853H25.0431V22.5176Z" stroke="currentColor" stroke-width="1.5"
+                stroke-linecap="round" stroke-linejoin="round"></path>
+              <path d="M16.7065 22.5176H15.0362V24.1853H16.7065V22.5176Z" stroke="currentColor" stroke-width="1.5"
+                stroke-linecap="round" stroke-linejoin="round"></path>
+              <path
+                d="M25.0244 5.03027H15.019C13.1704 5.03027 11.6785 6.52135 11.6785 8.36899V10.0383H28.3487V8.36899C28.365 6.52135 26.8731 5.03027 25.0244 5.03027Z"
+                stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+          </div>
+        </div>
+        <p class="text-sm">املاک</p>
+      </div>
+      <div class="flex flex-col items-center justify-center p-2 gap-2">
+        <div class="bg-categoryBgColor rounded-full">
+          <div class="w-14 h-14 p-2.5 flex justify-center items-center">
+            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M14 11V9.5C14 7.01472 16.0147 5 18.5 5H21.5C23.9853 5 26 7.01472 26 9.5V11M5 21.5H35M14 19.25V23.75M26 19.25V23.75M11 35H29C32.3137 35 35 32.3137 35 29V17C35 13.6863 32.3137 11 29 11H11C7.68629 11 5 13.6863 5 17V29C5 32.3137 7.68629 35 11 35Z"
+                stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path>
+            </svg>
+          </div>
+        </div>
+        <p class="text-sm">استخدام و کاریابی</p>
+      </div>
+      <div class="flex flex-col items-center justify-center p-2 gap-2">
+        <div class="bg-categoryBgColor rounded-full">
+          <div class="w-14 h-14 p-2.5 flex justify-center items-center">
+            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M14 11V9.5C14 7.01472 16.0147 5 18.5 5H21.5C23.9853 5 26 7.01472 26 9.5V11M5 17.5212C5 17.5212 9.67706 20.6367 16.9665 21.3663M35 17.5212C35 17.5212 30.3229 20.6367 23.0335 21.3663M11 35H29C32.3137 35 35 32.3137 35 29V17C35 13.6863 32.3137 11 29 11H11C7.68629 11 5 13.6863 5 17V29C5 32.3137 7.68629 35 11 35Z"
+                stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path>
+              <path
+                d="M23.3334 20.2663V21.9329C23.3334 21.9496 23.3334 21.9496 23.3334 21.9663C23.3334 23.7829 23.3167 25.2663 20 25.2663C16.7 25.2663 16.6667 23.7996 16.6667 21.9829V20.2663C16.6667 18.5996 16.6667 18.5996 18.3334 18.5996H21.6667C23.3334 18.5996 23.3334 18.5996 23.3334 20.2663Z"
+                stroke="currentColor" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round"
+                stroke-linejoin="round"></path>
+            </svg>
+          </div>
+        </div>
+        <p class="text-sm">خدمات کسب و کار</p>
+      </div>
+      <div class="flex flex-col items-center justify-center p-2 gap-2">
+        <div class="bg-categoryBgColor rounded-full">
+          <div class="w-14 h-14 p-2.5 flex justify-center items-center">
+            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M31.8421 13.1002V12.2393C31.8421 10.0861 30.0705 8.33301 27.8947 8.33301H12.1053C9.92947 8.33301 8.15789 10.0861 8.15789 12.2393V13.1002C6.35789 13.4627 5 15.0408 5 16.9268V24.7393C5 28.3174 6.91053 30.208 10.5263 30.208H12.8947V32.5518C12.8947 32.983 13.2484 33.333 13.6842 33.333C14.12 33.333 14.4737 32.983 14.4737 32.5518V30.208H25.5263V32.5518C25.5263 32.983 25.88 33.333 26.3158 33.333C26.7516 33.333 27.1053 32.983 27.1053 32.5518V30.208H29.4737C33.0895 30.208 35 28.3174 35 24.7393V16.9268C35 15.0408 33.6421 13.4627 31.8421 13.1002ZM12.1053 9.89551H27.8947C29.2005 9.89551 30.2632 10.9471 30.2632 12.2393V13.1002C28.4632 13.4627 27.1053 15.0408 27.1053 16.9268V22.3955H12.8947V16.9268C12.8947 15.0408 11.5368 13.4627 9.73684 13.1002V12.2393C9.73684 10.9471 10.7995 9.89551 12.1053 9.89551ZM33.4211 24.7393C33.4211 27.4408 32.2037 28.6455 29.4737 28.6455H10.5263C7.79632 28.6455 6.57895 27.4408 6.57895 24.7393V16.9268C6.57895 15.6346 7.64158 14.583 8.94737 14.583C10.2532 14.583 11.3158 15.6346 11.3158 16.9268V23.1768C11.3158 23.608 11.6695 23.958 12.1053 23.958H27.8947C28.3305 23.958 28.6842 23.608 28.6842 23.1768V16.9268C28.6842 15.6346 29.7468 14.583 31.0526 14.583C32.3584 14.583 33.4211 15.6346 33.4211 16.9268V24.7393Z"
+                fill="currentColor"></path>
+            </svg>
+          </div>
+        </div>
+        <p class="text-sm">لوازم خانگی</p>
+      </div>
+      <div class="flex flex-col items-center justify-center p-2 gap-2">
+        <div class="bg-categoryBgColor rounded-full">
+          <div class="w-14 h-14 p-2.5 flex justify-center items-center">
+            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M7.56604 31.5958L17.5701 21.5918" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"
+                stroke-linejoin="round"></path>
+              <path
+                d="M29.6824 33.1036L6.05859 9.47979C12.5928 2.94554 23.1644 2.94554 29.6824 9.47979C36.2167 15.9978 36.2167 26.5694 29.6824 33.1036Z"
+                stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path>
+              <path
+                d="M30.1195 10.2744C30.2005 11.6526 30.2816 15.7385 27.7846 20.0353C26.3092 22.5646 24.5094 24.2185 23.1799 25.1913"
+                stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path>
+              <path
+                d="M28.8386 8.9936C27.4604 8.91253 23.3745 8.83145 19.0778 11.3284C16.5484 12.8039 14.8946 14.6036 13.9218 15.9332"
+                stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path>
+              <path d="M6.05886 9.47949L4.58337 10.955" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                stroke-linejoin="round"></path>
+              <path d="M13.4359 16.8574L11.9604 18.3329" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                stroke-linejoin="round"></path>
+              <path d="M22.3046 25.7266L20.8291 27.202" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                stroke-linejoin="round"></path>
+              <path d="M29.6832 33.1035L28.2077 34.579" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                stroke-linejoin="round"></path>
+            </svg>
+          </div>
+        </div>
+        <p class="text-sm">ورزش و اوقات فراغت</p>
+      </div>
+      <div class="flex flex-col items-center justify-center p-2 gap-2">
+        <div class="bg-categoryBgColor rounded-full">
+          <div class="w-14 h-14 p-2.5 flex justify-center items-center">
+            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M34.583 23.3398V26.5507C34.583 28.448 33.0263 30.0047 31.129 30.0047H8.03706C6.13976 30.0047 4.58301 28.448 4.58301 26.5507V23.3398H34.583Z"
+                stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+              <path
+                d="M34.583 8.45406V23.3405H4.58301V8.45406C4.58301 6.55676 6.13976 5 8.03706 5H31.129C33.0263 5 34.583 6.55676 34.583 8.45406Z"
+                stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+              <path d="M22.9234 30.0059H16.2423L14.5883 35.0004H24.5774L22.9234 30.0059Z" stroke="currentColor"
+                stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+          </div>
+        </div>
+        <p class="text-sm">لوازم الکترونیکی</p>
+      </div>
+      <div class="flex flex-col items-center justify-center p-2 gap-2">
+        <div class="bg-categoryBgColor rounded-full">
+          <div class="w-14 h-14 p-2.5 flex justify-center items-center">
+            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="10" y="5" width="20" height="20" rx="2" stroke="currentColor" stroke-width="1.5"></rect>
+              <rect x="3.33337" y="25" width="33.3333" height="10" rx="3" stroke="currentColor" stroke-width="1.5">
+              </rect>
+              <ellipse cx="28.3333" cy="29.9997" rx="1.66667" ry="1.66667" fill="currentColor"></ellipse>
+              <circle cx="20" cy="29.9997" r="1.66667" fill="currentColor"></circle>
+              <ellipse cx="11.6667" cy="29.9997" rx="1.66667" ry="1.66667" fill="currentColor"></ellipse>
+              <path d="M21.6666 10L18.3333 10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                stroke-linejoin="round"></path>
+            </svg>
+          </div>
+        </div>
+        <p class="text-sm">صنعتی و اداری تجاری</p>
+      </div>
+      <div class="flex flex-col items-center justify-center p-2 gap-2">
+        <div class="bg-categoryBgColor rounded-full">
+          <div class="w-14 h-14 p-2.5 flex justify-center items-center">
+            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="8.33337" y="3.33301" width="23.3333" height="33.3333" rx="3" stroke="currentColor"
+                stroke-width="1.5" stroke-linejoin="round"></rect>
+              <path d="M18.3334 31.667H21.6667" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path>
+            </svg>
+          </div>
+        </div>
+        <p class="text-sm">موبایل و تبلت</p>
+      </div>
+      <div class="flex flex-col items-center justify-center p-2 gap-2">
+        <div class="bg-categoryBgColor rounded-full">
+          <div class="w-14 h-14 p-2.5 flex justify-center items-center">
+            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M12.3 8.60059C8.49996 9.56725 5.66661 12.9006 5.38328 16.8506L4.59995 27.0172C4.58328 27.1839 4.64996 27.3672 4.76662 27.5006C4.88329 27.6339 5.04995 27.7006 5.24995 27.7006H8.01662"
+                stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+              <path d="M9.71753 20V30.9333V32.2167C9.71753 33.9833 11.1509 35.4167 12.9342 35.4167H20.0009"
+                stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+              <path
+                d="M27.6998 8.60059C31.4998 9.56725 34.3332 12.9006 34.6165 16.8506L35.3998 27.0172C35.4165 27.1839 35.3498 27.3672 35.2332 27.5006C35.1165 27.6339 34.9498 27.7006 34.7498 27.7006H31.9832"
+                stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+              <path
+                d="M27.7005 8.59968C27.8505 8.31635 28.1171 7.68301 28.0838 6.86635C28.0671 6.44968 28.0171 5.78301 27.5005 5.23301C27.2338 4.94967 26.7005 4.58301 25.7671 4.58301H20.0005H14.2338C13.3171 4.58301 12.7838 4.94967 12.5005 5.23301C12.1171 5.64967 11.9171 6.21635 11.9171 6.86635C11.9171 7.39968 12.0505 7.99968 12.3005 8.59968C13.8505 11.3997 16.8005 13.1497 20.0005 13.1497C23.2005 13.1497 26.1671 11.3997 27.7005 8.59968Z"
+                stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+              <path d="M30.2833 20V30.9333V32.2167C30.2833 33.9833 28.85 35.4167 27.0667 35.4167H20"
+                stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+              <path d="M17.4338 13.1494V16.0328" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                stroke-linejoin="round"></path>
+              <path d="M22.5662 13.1494V18.2828" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                stroke-linejoin="round"></path>
+            </svg>
+          </div>
+        </div>
+        <p class="text-xs">لوازم شخصی</p>
+      </div>
+
+    </section>
+
+    <!-- Last Advertise Section -->
+
+    <section class="mt-14 px-20">
+      <p class="font-black text-lg pb-10">همه آگهی ها در ایران</p>
+      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-6 gap-2">
+        <!-- Advertise Item 1 -->
+        <div class="flex flex-col justify-center items-start">
+          <div class="w-48 relative">
+            <img class="rounded-2xl w-full"
+              src="https://cdn.sheypoor.com/imgs/2025/09/20/455898196/190x190_af/455898196_a80b687d87f17dc440e7f5d8842345cc.webp"
+              alt="">
+            <div class="absolute w-8 h-8 bg-gray-300  rounded-full content-center justify-items-center right-2 top-1.5">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                stroke="currentColor" class="size-6">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12Z" />
+              </svg>
+            </div>
+            <div class="absolute px-2 py-1 rounded-lg bg-gray-300  flex justify-center bottom-2 right-1.5">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none">
+                <path fill="currentColor"
+                  d="M20.52 6.314c-.42-.556-1.092-.902-2-1.03l-8.842-1.24c-.909-.127-1.646.02-2.2.437-.556.419-.903 1.091-1.03 1.998l-.123.867H5.86C4.016 7.346 3 8.362 3 10.207v7.257c0 1.845 1.016 2.86 2.86 2.86h8.932c1.599 0 2.572-.765 2.805-2.168 1.305-.105 2.137-.952 2.354-2.459l1.003-7.183c.13-.905-.017-1.645-.435-2.2ZM5.86 8.602h8.932c1.14 0 1.606.465 1.606 1.605v4.253l-2.866-2.866a1.377 1.377 0 0 0-1.945 0l-3.493 3.494-.516-.517a1.376 1.376 0 0 0-1.945 0L4.256 15.95v-5.742c0-1.14.465-1.605 1.605-1.605Zm8.932 10.467H5.861c-1.052 0-1.524-.403-1.592-1.359l2.252-2.251a.123.123 0 0 1 .169 0l.7.7a.997.997 0 0 0 1.409 0l3.677-3.677a.123.123 0 0 1 .169 0l3.753 3.753v1.229c0 1.14-.465 1.605-1.606 1.605Zm4.92-10.73-1.005 7.183c-.121.842-.44 1.266-1.053 1.37v-6.685c0-1.845-1.016-2.86-2.862-2.86h-7.2l.098-.692c.08-.565.262-.96.543-1.171.278-.21.705-.277 1.269-.196l8.843 1.24c.566.08.96.261 1.17.541.211.279.276.706.196 1.27Zm-13.14 3.404c0-.462.371-.837.833-.837h.006a.837.837 0 1 1-.839.837Z">
+                </path>
+              </svg>
+              <span class="text-sm">2</span>
+            </div>
+          </div>
+          <h2 class="py-4 text-sm text-neutral-800 font-bold">آپارتمان ویلایی 100 متری</h2>
+          <h2 class="text-sm text-neutral-800 font-bold">230000 تومان</h2>
+          <p class="py-4 text-sm text-neutral-500">طهران ، آریا شهر</p>
+          <p class=" text-sm text-neutral-500">لحظاتی پیش</p>
+        </div>
+        <!-- Advertise Item 2 -->
+        <div class="flex flex-col justify-center items-start">
+          <div class="w-48 relative">
+            <img class="rounded-2xl w-full"
+              src="https://cdn.sheypoor.com/imgs/2025/09/20/455898196/190x190_af/455898196_a80b687d87f17dc440e7f5d8842345cc.webp"
+              alt="">
+            <div class="absolute w-8 h-8 bg-gray-300  rounded-full content-center justify-items-center right-2 top-1.5">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                stroke="currentColor" class="size-6">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12Z" />
+              </svg>
+            </div>
+            <div class="absolute px-2 py-1 rounded-lg bg-gray-300  flex justify-center bottom-2 right-1.5">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none">
+                <path fill="currentColor"
+                  d="M20.52 6.314c-.42-.556-1.092-.902-2-1.03l-8.842-1.24c-.909-.127-1.646.02-2.2.437-.556.419-.903 1.091-1.03 1.998l-.123.867H5.86C4.016 7.346 3 8.362 3 10.207v7.257c0 1.845 1.016 2.86 2.86 2.86h8.932c1.599 0 2.572-.765 2.805-2.168 1.305-.105 2.137-.952 2.354-2.459l1.003-7.183c.13-.905-.017-1.645-.435-2.2ZM5.86 8.602h8.932c1.14 0 1.606.465 1.606 1.605v4.253l-2.866-2.866a1.377 1.377 0 0 0-1.945 0l-3.493 3.494-.516-.517a1.376 1.376 0 0 0-1.945 0L4.256 15.95v-5.742c0-1.14.465-1.605 1.605-1.605Zm8.932 10.467H5.861c-1.052 0-1.524-.403-1.592-1.359l2.252-2.251a.123.123 0 0 1 .169 0l.7.7a.997.997 0 0 0 1.409 0l3.677-3.677a.123.123 0 0 1 .169 0l3.753 3.753v1.229c0 1.14-.465 1.605-1.606 1.605Zm4.92-10.73-1.005 7.183c-.121.842-.44 1.266-1.053 1.37v-6.685c0-1.845-1.016-2.86-2.862-2.86h-7.2l.098-.692c.08-.565.262-.96.543-1.171.278-.21.705-.277 1.269-.196l8.843 1.24c.566.08.96.261 1.17.541.211.279.276.706.196 1.27Zm-13.14 3.404c0-.462.371-.837.833-.837h.006a.837.837 0 1 1-.839.837Z">
+                </path>
+              </svg>
+              <span class="text-sm">2</span>
+            </div>
+          </div>
+          <h2 class="py-4 text-sm text-neutral-800 font-bold">آپارتمان ویلایی 100 متری</h2>
+          <h2 class="text-sm text-neutral-800 font-bold">230000 تومان</h2>
+          <p class="py-4 text-sm text-neutral-500">طهران ، آریا شهر</p>
+          <p class=" text-sm text-neutral-500">لحظاتی پیش</p>
+        </div>
+        <div class="flex flex-col justify-center items-start">
+          <div class="w-48 relative">
+            <img class="rounded-2xl w-full"
+              src="https://cdn.sheypoor.com/imgs/2025/09/20/455898196/190x190_af/455898196_a80b687d87f17dc440e7f5d8842345cc.webp"
+              alt="">
+            <div class="absolute w-8 h-8 bg-gray-300  rounded-full content-center justify-items-center right-2 top-1.5">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                stroke="currentColor" class="size-6">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12Z" />
+              </svg>
+            </div>
+            <div class="absolute px-2 py-1 rounded-lg bg-gray-300  flex justify-center bottom-2 right-1.5">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none">
+                <path fill="currentColor"
+                  d="M20.52 6.314c-.42-.556-1.092-.902-2-1.03l-8.842-1.24c-.909-.127-1.646.02-2.2.437-.556.419-.903 1.091-1.03 1.998l-.123.867H5.86C4.016 7.346 3 8.362 3 10.207v7.257c0 1.845 1.016 2.86 2.86 2.86h8.932c1.599 0 2.572-.765 2.805-2.168 1.305-.105 2.137-.952 2.354-2.459l1.003-7.183c.13-.905-.017-1.645-.435-2.2ZM5.86 8.602h8.932c1.14 0 1.606.465 1.606 1.605v4.253l-2.866-2.866a1.377 1.377 0 0 0-1.945 0l-3.493 3.494-.516-.517a1.376 1.376 0 0 0-1.945 0L4.256 15.95v-5.742c0-1.14.465-1.605 1.605-1.605Zm8.932 10.467H5.861c-1.052 0-1.524-.403-1.592-1.359l2.252-2.251a.123.123 0 0 1 .169 0l.7.7a.997.997 0 0 0 1.409 0l3.677-3.677a.123.123 0 0 1 .169 0l3.753 3.753v1.229c0 1.14-.465 1.605-1.606 1.605Zm4.92-10.73-1.005 7.183c-.121.842-.44 1.266-1.053 1.37v-6.685c0-1.845-1.016-2.86-2.862-2.86h-7.2l.098-.692c.08-.565.262-.96.543-1.171.278-.21.705-.277 1.269-.196l8.843 1.24c.566.08.96.261 1.17.541.211.279.276.706.196 1.27Zm-13.14 3.404c0-.462.371-.837.833-.837h.006a.837.837 0 1 1-.839.837Z">
+                </path>
+              </svg>
+              <span class="text-sm">2</span>
+            </div>
+          </div>
+          <h2 class="py-4 text-sm text-neutral-800 font-bold">آپارتمان ویلایی 100 متری</h2>
+          <h2 class="text-sm text-neutral-800 font-bold">230000 تومان</h2>
+          <p class="py-4 text-sm text-neutral-500">طهران ، آریا شهر</p>
+          <p class=" text-sm text-neutral-500">لحظاتی پیش</p>
+        </div>
+        <div class="flex flex-col justify-center items-start">
+          <div class="w-48 relative">
+            <img class="rounded-2xl w-full"
+              src="https://cdn.sheypoor.com/imgs/2025/09/20/455898196/190x190_af/455898196_a80b687d87f17dc440e7f5d8842345cc.webp"
+              alt="">
+            <div class="absolute w-8 h-8 bg-gray-300  rounded-full content-center justify-items-center right-2 top-1.5">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                stroke="currentColor" class="size-6">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12Z" />
+              </svg>
+            </div>
+            <div class="absolute px-2 py-1 rounded-lg bg-gray-300  flex justify-center bottom-2 right-1.5">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none">
+                <path fill="currentColor"
+                  d="M20.52 6.314c-.42-.556-1.092-.902-2-1.03l-8.842-1.24c-.909-.127-1.646.02-2.2.437-.556.419-.903 1.091-1.03 1.998l-.123.867H5.86C4.016 7.346 3 8.362 3 10.207v7.257c0 1.845 1.016 2.86 2.86 2.86h8.932c1.599 0 2.572-.765 2.805-2.168 1.305-.105 2.137-.952 2.354-2.459l1.003-7.183c.13-.905-.017-1.645-.435-2.2ZM5.86 8.602h8.932c1.14 0 1.606.465 1.606 1.605v4.253l-2.866-2.866a1.377 1.377 0 0 0-1.945 0l-3.493 3.494-.516-.517a1.376 1.376 0 0 0-1.945 0L4.256 15.95v-5.742c0-1.14.465-1.605 1.605-1.605Zm8.932 10.467H5.861c-1.052 0-1.524-.403-1.592-1.359l2.252-2.251a.123.123 0 0 1 .169 0l.7.7a.997.997 0 0 0 1.409 0l3.677-3.677a.123.123 0 0 1 .169 0l3.753 3.753v1.229c0 1.14-.465 1.605-1.606 1.605Zm4.92-10.73-1.005 7.183c-.121.842-.44 1.266-1.053 1.37v-6.685c0-1.845-1.016-2.86-2.862-2.86h-7.2l.098-.692c.08-.565.262-.96.543-1.171.278-.21.705-.277 1.269-.196l8.843 1.24c.566.08.96.261 1.17.541.211.279.276.706.196 1.27Zm-13.14 3.404c0-.462.371-.837.833-.837h.006a.837.837 0 1 1-.839.837Z">
+                </path>
+              </svg>
+              <span class="text-sm">2</span>
+            </div>
+          </div>
+          <h2 class="py-4 text-sm text-neutral-800 font-bold">آپارتمان ویلایی 100 متری</h2>
+          <h2 class="text-sm text-neutral-800 font-bold">230000 تومان</h2>
+          <p class="py-4 text-sm text-neutral-500">طهران ، آریا شهر</p>
+          <p class=" text-sm text-neutral-500">لحظاتی پیش</p>
+        </div>
+        <div class="flex flex-col justify-center items-start">
+          <div class="w-48 relative">
+            <img class="rounded-2xl w-full"
+              src="https://cdn.sheypoor.com/imgs/2025/09/20/455898196/190x190_af/455898196_a80b687d87f17dc440e7f5d8842345cc.webp"
+              alt="">
+            <div class="absolute w-8 h-8 bg-gray-300  rounded-full content-center justify-items-center right-2 top-1.5">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                stroke="currentColor" class="size-6">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12Z" />
+              </svg>
+            </div>
+            <div class="absolute px-2 py-1 rounded-lg bg-gray-300  flex justify-center bottom-2 right-1.5">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none">
+                <path fill="currentColor"
+                  d="M20.52 6.314c-.42-.556-1.092-.902-2-1.03l-8.842-1.24c-.909-.127-1.646.02-2.2.437-.556.419-.903 1.091-1.03 1.998l-.123.867H5.86C4.016 7.346 3 8.362 3 10.207v7.257c0 1.845 1.016 2.86 2.86 2.86h8.932c1.599 0 2.572-.765 2.805-2.168 1.305-.105 2.137-.952 2.354-2.459l1.003-7.183c.13-.905-.017-1.645-.435-2.2ZM5.86 8.602h8.932c1.14 0 1.606.465 1.606 1.605v4.253l-2.866-2.866a1.377 1.377 0 0 0-1.945 0l-3.493 3.494-.516-.517a1.376 1.376 0 0 0-1.945 0L4.256 15.95v-5.742c0-1.14.465-1.605 1.605-1.605Zm8.932 10.467H5.861c-1.052 0-1.524-.403-1.592-1.359l2.252-2.251a.123.123 0 0 1 .169 0l.7.7a.997.997 0 0 0 1.409 0l3.677-3.677a.123.123 0 0 1 .169 0l3.753 3.753v1.229c0 1.14-.465 1.605-1.606 1.605Zm4.92-10.73-1.005 7.183c-.121.842-.44 1.266-1.053 1.37v-6.685c0-1.845-1.016-2.86-2.862-2.86h-7.2l.098-.692c.08-.565.262-.96.543-1.171.278-.21.705-.277 1.269-.196l8.843 1.24c.566.08.96.261 1.17.541.211.279.276.706.196 1.27Zm-13.14 3.404c0-.462.371-.837.833-.837h.006a.837.837 0 1 1-.839.837Z">
+                </path>
+              </svg>
+              <span class="text-sm">2</span>
+            </div>
+          </div>
+          <h2 class="py-4 text-sm text-neutral-800 font-bold">آپارتمان ویلایی 100 متری</h2>
+          <h2 class="text-sm text-neutral-800 font-bold">230000 تومان</h2>
+          <p class="py-4 text-sm text-neutral-500">طهران ، آریا شهر</p>
+          <p class=" text-sm text-neutral-500">لحظاتی پیش</p>
+        </div>
+        <div class="flex flex-col justify-center items-start">
+          <div class="w-48 relative">
+            <img class="rounded-2xl w-full"
+              src="https://cdn.sheypoor.com/imgs/2025/09/20/455898196/190x190_af/455898196_a80b687d87f17dc440e7f5d8842345cc.webp"
+              alt="">
+            <div class="absolute w-8 h-8 bg-gray-300  rounded-full content-center justify-items-center right-2 top-1.5">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                stroke="currentColor" class="size-6">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12Z" />
+              </svg>
+            </div>
+            <div class="absolute px-2 py-1 rounded-lg bg-gray-300  flex justify-center bottom-2 right-1.5">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none">
+                <path fill="currentColor"
+                  d="M20.52 6.314c-.42-.556-1.092-.902-2-1.03l-8.842-1.24c-.909-.127-1.646.02-2.2.437-.556.419-.903 1.091-1.03 1.998l-.123.867H5.86C4.016 7.346 3 8.362 3 10.207v7.257c0 1.845 1.016 2.86 2.86 2.86h8.932c1.599 0 2.572-.765 2.805-2.168 1.305-.105 2.137-.952 2.354-2.459l1.003-7.183c.13-.905-.017-1.645-.435-2.2ZM5.86 8.602h8.932c1.14 0 1.606.465 1.606 1.605v4.253l-2.866-2.866a1.377 1.377 0 0 0-1.945 0l-3.493 3.494-.516-.517a1.376 1.376 0 0 0-1.945 0L4.256 15.95v-5.742c0-1.14.465-1.605 1.605-1.605Zm8.932 10.467H5.861c-1.052 0-1.524-.403-1.592-1.359l2.252-2.251a.123.123 0 0 1 .169 0l.7.7a.997.997 0 0 0 1.409 0l3.677-3.677a.123.123 0 0 1 .169 0l3.753 3.753v1.229c0 1.14-.465 1.605-1.606 1.605Zm4.92-10.73-1.005 7.183c-.121.842-.44 1.266-1.053 1.37v-6.685c0-1.845-1.016-2.86-2.862-2.86h-7.2l.098-.692c.08-.565.262-.96.543-1.171.278-.21.705-.277 1.269-.196l8.843 1.24c.566.08.96.261 1.17.541.211.279.276.706.196 1.27Zm-13.14 3.404c0-.462.371-.837.833-.837h.006a.837.837 0 1 1-.839.837Z">
+                </path>
+              </svg>
+              <span class="text-sm">2</span>
+            </div>
+          </div>
+          <h2 class="py-4 text-sm text-neutral-800 font-bold">آپارتمان ویلایی 100 متری</h2>
+          <h2 class="text-sm text-neutral-800 font-bold">230000 تومان</h2>
+          <p class="py-4 text-sm text-neutral-500">طهران ، آریا شهر</p>
+          <p class=" text-sm text-neutral-500">لحظاتی پیش</p>
+        </div>
+
+      </div>
+
+    </section>
+
+    <section class="mt-10 flex items-center justify-center mb-10 hover:text-white">
+      <a href="#" class="px-12 text-xl sm:text-sm py-2 border border-blue-500 rounded-full text-center hover:bg-blue-500  transition-colors duration-300">نمایش بیشتر</a>
+    </section>
+
+    <!-- Desktop Footer -->
+
+    <footer class="hidden lg:block">
+       <div class="flex justify-start px-40 bg-gray-100 py-10">
+        <!-- col right item 1  -->
+        <div class="px-20">
+          <span class="font-bold">شیپور</span>
+          <div class="flex flex-col text-gray-400 h-full gap-3">
+          <p class="pt-1.5">درباره شیپور</p>
+          <p>بلاگ</p>
+          <p>نقشه سایت</p>
+          <p>فرصت های شغلی</p>
+          </div>
+        </div>
+        <!-- col right item 2  -->
+        <div class="pr-20">
+          <span class="font-bold">راهنمای مشتریان</span>
+          <div class="flex flex-col text-gray-400 h-full gap-3">
+            <p class="pt-1.5">سوالات متداول</p>
+          <p>تماس با پشتیبانی</p>
+          <p>راهنما و پشتیبانی</p>
+          <p>قوانین و مقررات</p>
+          </div>
+        </div>
+
+        <!-- col right item 3  -->
+        <div class="pr-20">
+          <span class="font-bold">خدمات</span>
+          <div class="flex flex-col text-gray-400 h-full gap-3">
+            <p class="pt-1.5">قیمت روز خودرو</p>
+          <p>مشخصات فنی خودرو</p>
+          <p>همه فروشگاه ها</p>
+          <p>همه مشاوران</p>
+          <p>دانلود آلونک</p>
+          <p>فروش سازمانی</p>
+          </div>
+        </div>
+
+       </div>
+       <div></div>
+    </footer>
+
+
+    <!-- Footer in Mobile Screen -->
+    <section class="w-full h-14 z-30 sticky bottom-0  bg-white md:hidden flex justify-between px-3">
+      <div class="flex flex-col justify-center items-center">
+        <div class="w-6 h-6">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 768" fill="none" name="sheypoor">
+            <path fill="blue"
+              d="m684.589 544.832 50.563-138.813c2.663-7.68-1.18-16.247-8.87-18.902l-55.591-20.087c-7.687-2.656-16.262 1.184-18.922 8.861l-10.054 27.764-208.461-75.904-30.457 83.29 208.461 75.904-10.052 27.764c-2.662 7.68 1.181 16.243 8.87 18.902l55.591 20.083c7.392 2.954 15.965-1.18 18.922-8.861z">
+            </path>
+            <path fill="blue"
+              d="M369.094 317.156c-18.333.296-34.889 3.544-49.971 8.271-2.661.887-5.618 1.769-8.279 2.954-15.08 5.609-28.387 12.697-39.327 20.672-5.914 4.138-11.236 8.567-15.967 12.407l-.296.295c-4.731 4.432-9.166 8.567-13.01 12.7-15.968 17.129-23.951 32.784-29.273 43.12-2.365 5.318-4.139 9.158-5.027 12.112l-1.478 4.135c-7.984 21.856-11.532 45.188-10.645 68.522.296 9.155 1.478 18.016 3.253 26.877v.295c5.618 27.175 17.446 52.868 34.596 74.723 5.914 7.385 12.419 14.473 19.516 20.973 17.15 15.651 37.257 28.058 59.138 36.032s45.242 11.517 68.599 10.63c8.576-.295 17.152-1.475 25.728-2.95 27.497-5.318 53.815-17.133 75.991-34.557 7.69-5.907 14.489-12.407 20.996-19.495 15.671-17.129 28.09-37.213 36.073-59.068 0 0 .592-1.478 1.478-4.138.886-2.656 2.071-6.79 3.843-12.404 2.663-11.222 6.505-28.649 5.325-51.686 0-2.953-.298-5.907-.592-8.861-.298-4.135-.889-7.975-1.478-11.815-2.957-18.016-9.168-38.099-20.701-58.774-1.478-2.362-2.957-5.02-4.436-7.382a176.289 176.289 0 0 0-33.411-38.989c-15.376-13.289-34.006-25.104-55.885-33.079a453726.096 453726.096 0 0 1-15.082 41.644l-15.079 41.644c45.83 16.835 69.782 67.635 52.928 113.709-13.011 36.035-47.312 58.186-83.386 58.186a88.971 88.971 0 0 1-30.16-5.315c-45.833-16.835-69.784-67.639-52.929-113.712 16.855-45.779 67.713-69.703 113.841-52.868l15.079-41.644 15.082-41.644c-20.403-7.385-41.101-10.633-60.32-10.633-2.071-.886-3.549-.886-4.733-.886z">
+            </path>
+            <path fill="blue"
+              d="m402.8 411.031 30.457-83.29-114.728-41.643-156.716-184.89c-7.392-8.565-21.29-6.202-25.134 4.43L32.892 390.948c-3.844 10.634 5.322 21.562 16.263 19.495l239.214-41.056L402.8 411.031z">
+            </path>
+          </svg>
+        </div>
+        <p class="font-normal text-sm">آگهی ها</p>
+      </div>
+      <div class="flex flex-col justify-center items-center">
+        <div class="w-6 h-6">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+            stroke="currentColor" class="size-6">
+            <path stroke-linecap="round" stroke-linejoin="round"
+              d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12Z" />
+          </svg>
+
+        </div>
+        <p class="font-normal text-sm">ذخیره ها</p>
+      </div>
+      <div class="flex flex-col justify-center items-center">
+        <div class="w-6 h-6">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 32 32">
+            <rect width="28" height="28" x="2" y="2" fill="blue" rx="14"></rect>
+            <g>
+              <path fill="#ffffff"
+                d="M22 17h-5v5c0 .55-.45 1-1 1s-1-.45-1-1v-5h-5c-.55 0-1-.45-1-1s.45-1 1-1h5v-5c0-.55.45-1 1-1s1 .45 1 1v5h5c.55 0 1 .45 1 1s-.45 1-1 1Z">
+              </path>
+            </g>
+            <defs>
+              <clipPath>
+                <path fill="currentColor" d="M4 4h24v24H4z"></path>
+              </clipPath>
+            </defs>
+          </svg>
+        </div>
+        <p class="font-normal text-sm">ثبت آگهی</p>
+      </div>
+      <div class="flex flex-col justify-center items-center">
+        <div class="w-6 h-6">
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <g id="2 Speech Bubbles (Chat)">
+              <g id="Group">
+                <path id="Vector"
+                  d="M9.94 20.7499C8.76 20.7499 7.62 20.4999 6.55 19.9999L2.89 20.5299C2.65 20.5699 2.42 20.4799 2.25 20.3199C2.08 20.1499 1.99999 19.9099 2.03999 19.6799L2.60001 15.9699C2.20001 15.0099 2 14.0099 2 12.9999C2 10.9799 2.79 9.05994 4.23 7.60994C4.52 7.30994 4.99999 7.31994 5.28999 7.60994C5.57999 7.89994 5.58999 8.37994 5.28999 8.66994C4.12999 9.83994 3.49001 11.3699 3.49001 12.9999C3.49001 13.8699 3.68 14.7399 4.06 15.5699C4.14 15.7399 4.15 15.9299 4.09 16.1099L3.67 18.9099L6.56 18.4899C6.71 18.4699 6.86 18.4899 7 18.5599C8.12 19.1199 9.37 19.3399 10.58 19.2199C10.98 19.1699 11.36 19.4799 11.4 19.8899C11.44 20.2999 11.14 20.6699 10.73 20.7099C10.48 20.7399 10.21 20.7499 9.94 20.7499Z"
+                  fill="currentColor"></path>
+              </g>
+              <path id="Vector_2"
+                d="M22.0101 11C22.0101 6.73 18.4401 3.25 14.0601 3.25C11.9101 3.25 9.91011 4.07 8.43011 5.54C6.94011 7.01 6.12012 8.94 6.12012 11C6.12012 15.27 9.68012 18.75 14.0601 18.75C14.4601 18.75 14.8401 18.72 15.1601 18.67C15.1701 18.67 15.1901 18.67 15.2001 18.66C15.9901 18.55 16.7401 18.33 17.4501 18L21.1101 18.53C21.3501 18.57 21.5801 18.49 21.7501 18.32C21.9101 18.15 21.9901 17.91 21.9601 17.68L21.4001 13.96C21.8001 13.01 22.0101 12.01 22.0101 11ZM11.6101 11.25C11.5101 11.56 11.2101 11.78 10.8601 11.78C10.4201 11.78 10.0601 11.43 10.0601 11C10.0601 10.57 10.4201 10.22 10.8601 10.22C10.9501 10.22 11.0301 10.23 11.1101 10.26C11.4301 10.36 11.6601 10.66 11.6601 11C11.6601 11.09 11.6401 11.17 11.6101 11.25ZM14.0601 11.78C13.6201 11.78 13.2601 11.43 13.2601 11C13.2601 10.57 13.6201 10.22 14.0601 10.22C14.5001 10.22 14.8601 10.57 14.8601 11C14.8601 11.43 14.5001 11.78 14.0601 11.78ZM17.2601 11.78C16.8201 11.78 16.4601 11.43 16.4601 11C16.4601 10.57 16.8201 10.22 17.2601 10.22C17.7001 10.22 18.0601 10.57 18.0601 11C18.0601 11.43 17.7001 11.78 17.2601 11.78Z"
+                fill="currentColor"></path>
+            </g>
+          </svg>
+        </div>
+        <p class="font-normal text-sm">پیام ها</p>
+      </div>
+      <div class="flex flex-col justify-center items-center">
+        <div class="w-6 h-6">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-6">
+            <path fill-rule="evenodd"
+              d="M7.5 6a4.5 4.5 0 1 1 9 0 4.5 4.5 0 0 1-9 0ZM3.751 20.105a8.25 8.25 0 0 1 16.498 0 .75.75 0 0 1-.437.695A18.683 18.683 0 0 1 12 22.5c-2.786 0-5.433-.608-7.812-1.7a.75.75 0 0 1-.437-.695Z"
+              clip-rule="evenodd" />
+          </svg>
+
+        </div>
+        <p class="font-normal text-sm">حساب من</p>
+      </div>
+    </section>
+
+   
+
+
+
+  </div>
+</body>
+
+</html>

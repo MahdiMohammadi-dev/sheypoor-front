@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "vazir";
+  src: url("../fonts/Vazir.ttf");
+}
+
+@font-face {
+  font-family: "mainFont";
+  src: url("../fonts/test.woff");
+}
+
+@theme {
+  --font-vazir: "vazir";
+  --font-mainFont: "mainFont";
+  --color-lightBg: rgb(250, 250, 252);
+  --color-categoryBgColor: rgb(242, 242, 245);
+  --animate-labelAnimate:
+}
+
+.bodyclass {
+  overflow-y: hidden;
+}
+
+/* In your global CSS */
+
+.custom-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: #3b82f6 #cae4fd;
+
+}
+
+[x-cloak] {
+  display: none !important;
+}
